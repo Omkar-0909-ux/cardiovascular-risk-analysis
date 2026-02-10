@@ -1,0 +1,4 @@
+risk_category,age_mean,age_min,age_max,bmi_mean,systolic_bp_mean,diastolic_bp_mean,cholesterol_mg_dl_mean,resting_heart_rate_mean,daily_steps_mean,physical_activity_hours_per_week_mean,sleep_hours_mean,diet_quality_score_mean,stress_level_mean,alcohol_units_per_week_mean
+High,73.07,18,90,31.87,162.48,105.48,270.26,77.2,4218.45,1.75,6.72,3.68,5.91,4.98
+Low,37.04,18,86,24.8,133.95,87.09,212.1,70.94,7582.98,4.95,6.97,6.53,3.96,2.66
+Medium,55.53,18,90,28.6,148.52,96.71,242.95,74.67,5591.28,2.93,6.88,4.98,5.05,3.94
